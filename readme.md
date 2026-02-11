@@ -1,6 +1,6 @@
-# Lightweight Edge-IDS: An Optimized CNN-LSTM Framework for Fog Computing
+# Scalable CNN-LSTM Intrusion Detection for Fog Nodes: Bridging Simulation and Deployment
 
-This repository contains the implementation of an improved, deployment-ready Intrusion Detection System (IDS) designed for resource-constrained Fog nodes. By combining a hybrid **CNN-LSTM** architecture with **TFLite Quantization** and **Parquet-based Data Engineering**, this system achieves state-of-the-art performance on the **CICIoT2023** dataset.
+This repository contains the implementation of an improved, scalable, deployment-ready Intrusion Detection System (IDS) designed for resource-constrained Fog nodes. By combining a hybrid **CNN-LSTM** architecture with **TFLite Quantization** and **Parquet-based Data Engineering**, this system achieves state-of-the-art performance on the **CICIoT2023** dataset.
 
 ## Key Achievements
 
